@@ -55,7 +55,6 @@ pub fn count_squares(map: Vec<(usize,usize)>) -> usize {
                 }
                 rotx+=1;
             }
-            
             delta +=1;
         }
     }
